@@ -1,0 +1,7 @@
+#group,false,false,false,false,false
+#datatype,string,double,double,double,dateTime:RFC3339
+#default,,,,,
+,device,gas_ppm,humidity,temperature,time
+,esp32_lab,24185.83,40,24,2026-07-13T19:39:08.126094905Z
+,esp32_lab,18320.22,40,24,2026-07-13T19:40:22.447714803Z
+,esp32_lab,4518.66,40,24,2026-07-13T19:41:22.635491315Z
